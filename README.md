@@ -14,3 +14,4 @@ Python, Django, Celery, Redis, instagrapi, Cosmograph
 ## Status
 🚧 Initial setup
 
+# InstaGraphX
